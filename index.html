@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio</title>
+    <style>
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(210, 191, 114);
+}
+
+/* ── HEADER ── */
+#header {
+    height: 15%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+#fakeheader {
+    height: 15%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+.name {
+    height: 82%;
+    width: 70%;
+    color: bisque;
+    padding-top: 20px;
+    font-size: x-large;
+    padding-left: 50px;
+    padding-right: 40px;
+    padding-bottom: 80px;
+}
+
+.text {
+    height: 82%;
+    width: 70%;
+    color: bisque;
+    padding-top: 20px;
+    font-size: x-large;
+    padding-left: 50px;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+.text:hover {
+    color: chocolate;
+}
+
+#contact {
+    color: bisque;
+    height: 82%;
+    width: 70%;
+    padding-top: 20px;
+    font-size: x-large;
+    cursor: pointer;
+}
+
+#contact:hover {
+    color: chocolate;
+}
+
+/* ── PAGE 1 — HOME ── */
+#page1 {
+    height: 85vh;
+    width: 100%;
+    background-color: rgb(210, 191, 114);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 8%;
+}
+
+#name1 {
+    max-width: 600px;
+}
+
+.welcome-text {
+    font-size: medium;
+    font-weight: lighter;
+    letter-spacing: 3px;
+    color: rgb(80, 60, 10);
+    margin-bottom: 16px;
+}
+
+.hero-name {
+    font-size: 3rem;
+    font-weight: bold;
+    color: black;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero-role {
+    font-size: 1.2rem;
+    color: rgb(80, 60, 10);
+    margin-bottom: 32px;
+    font-weight: lighter;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hero-btns button {
+    padding: 12px 28px;
+    font-size: 1rem;
+    background-color: black;
+    color: bisque;
+    border: 2px solid black;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.hero-btns button:hover {
+    background-color: chocolate;
+    border-color: chocolate;
+    color: white;
+}
+
+.hero-btns button.outline {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+.hero-btns button.outline:hover {
+    background-color: black;
+    color: bisque;
+}
+
+/* ── PAGE 2 — ABOUT ── */
+#page2 {
+    min-height: 85vh;
+    width: 100%;
+    background-color: rgb(230, 215, 150);
+    padding: 60px 8%;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 50px;
+    border-bottom: 4px solid black;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+.about-container {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.about-left {
+    flex-shrink: 0;
+}
+
+.about-avatar {
+    width: 140px;
+    height: 140px;
+    background-color: black;
+    color: bisque;
+    font-size: 2.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.3s, background-color 0.3s, box-shadow 0.3s;
+    cursor: default;
+}
+
+.about-avatar:hover {
+    transform: scale(1.12) rotate(5deg);
+    background-color: chocolate;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.about-right {
+    flex: 1;
+    min-width: 260px;
+}
+
+.about-text {
+    font-size: 1.15rem;
+    color: rgb(40, 30, 5);
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.about-text strong {
+    color: black;
+}
+
+.cert-title-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+    margin-top: 28px;
+    margin-bottom: 14px;
+}
+
+.cert-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cert-box {
+    background-color: black;
+    color: bisque;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    cursor: default;
+    transition: background-color 0.2s;
+}
+
+.cert-box:hover {
+    background-color: chocolate;
+}
+
+/* ── PAGE 3 — SKILLS ── */
+#page3 {
+    min-height: 85vh;
+    width: 100%;
+    background-color: rgb(210, 191, 114);
+    padding: 60px 8%;
+}
+
+.skills-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skill-category {
+    flex: 1;
+    min-width: 240px;
+    background-color: black;
+    padding: 28px;
+    color: bisque;
+    border-radius: 16px;
+    transition: transform 0.25s, box-shadow 0.25s;
+    cursor: default;
+}
+
+.skill-category:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.skill-cat-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 24px;
+    color: bisque;
+    letter-spacing: 1px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.skill-name {
+    width: 90px;
+    font-size: 0.9rem;
+    color: bisque;
+    flex-shrink: 0;
+}
+
+.skill-bar {
+    flex: 1;
+    height: 8px;
+    background-color: rgb(60, 50, 20);
+}
+
+.skill-fill {
+    height: 100%;
+    background-color: chocolate;
+    transition: background-color 0.3s;
+}
+
+.skill-category:hover .skill-fill {
+    background-color: rgb(210, 191, 114);
+}
+
+.skill-pct {
+    font-size: 0.8rem;
+    color: rgb(200, 180, 120);
+    width: 36px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+/* ── PAGE 4 — PROJECTS ── */
+#page4 {
+    min-height: 85vh;
+    width: 100%;
+    background-color: rgb(230, 215, 150);
+    padding: 60px 8%;
+}
+
+.projects-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 280px;
+    background-color: black;
+    color: bisque;
+    padding: 32px;
+    border-radius: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+}
+
+.project-num {
+    font-size: 3rem;
+    font-weight: bold;
+    color: chocolate;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.project-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: bisque;
+    margin-bottom: 14px;
+}
+
+.project-desc {
+    font-size: 0.9rem;
+    color: rgb(200, 180, 120);
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    padding: 4px 12px;
+    border: 1px solid chocolate;
+    color: chocolate;
+    font-size: 0.78rem;
+}
+
+/* ── PAGE 5 — CERTIFICATES ── */
+#page5 {
+    min-height: 85vh;
+    width: 100%;
+    background-color: rgb(210, 191, 114);
+    padding: 60px 8%;
+}
+
+#page5 .section-title {
+    color: black;
+    border-bottom: none;
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+}
+
+#page5 .section-title span {
+    color: chocolate;
+    font-style: italic;
+}
+
+.cert-section-label {
+    font-size: 0.78rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: chocolate;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cert-section-label::before {
+    content: '';
+    width: 28px;
+    height: 2px;
+    background-color: chocolate;
+    display: inline-block;
+}
+
+.cert-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.cert-card {
+    flex: 1;
+    min-width: 220px;
+    max-width: 280px;
+    background-color: rgb(210, 191, 114);
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 36px 24px 28px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: default;
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+}
+
+.cert-card.pop {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.3s;
+}
+
+.cert-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    border-color: chocolate;
+    border-width: 3px;
+}
+
+.cert-card-icon {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.cert-card-name {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.cert-card-org {
+    font-size: 0.78rem;
+    color: chocolate;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.cert-card:hover .cert-card-org {
+    color: rgb(140, 60, 10);
+}
+
+/* ── PAGE 6 — CONTACT ── */
+#page6 {
+    min-height: 70vh;
+    width: 100%;
+    background-color: rgb(20, 20, 20);
+    padding: 80px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#page6 .section-title {
+    color: bisque;
+    border-bottom-color: chocolate;
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+    -webkit-text-stroke: 1.5px black;
+    text-shadow: 2px 2px 0px black, -1px -1px 0px black, 1px -1px 0px black, -1px 1px 0px black;
+}
+
+.contact-tagline {
+    color: rgb(180, 160, 110);
+    font-size: 1rem;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 700px;
+}
+
+.contact-sub {
+    color: rgb(170, 155, 110);
+    font-size: 1.05rem;
+    margin-bottom: 48px;
+    line-height: 1.8;
+}
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.contact-link {
+    color: bisque;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 16px 32px;
+    border: 1.5px solid rgb(80, 70, 50);
+    background-color: rgb(30, 30, 30);
+    transition: background-color 0.25s, border-color 0.25s, transform 0.2s;
+    min-width: 160px;
+}
+
+.contact-link:hover {
+    background-color: chocolate;
+    border-color: chocolate;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.footer-divider {
+    width: 60px;
+    height: 1px;
+    background-color: rgb(60, 55, 40);
+    margin: 0 auto 24px;
+}
+
+.footer-text {
+    color: rgb(80, 72, 52);
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+}
+
+/* ── SCROLL PROGRESS BAR ── */
+#scroll-bar {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(to right, chocolate, bisque);
+    z-index: 9999;
+    transition: width 0.1s linear;
+}
+
+/* ── CURSOR GLOW ── */
+#cursor-glow {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(210,180,80,0.12), transparent 70%);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    transition: left 0.08s, top 0.08s;
+}
+
+/* ── ACTIVE NAV ── */
+.nav-link.active {
+    color: chocolate !important;
+}
+.nav-link.active p {
+    color: chocolate !important;
+}
+
+/* ── HERO DECORATIVE CIRCLES ── */
+#page1 {
+    position: relative;
+    overflow: hidden;
+}
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.15;
+    pointer-events: none;
+}
+.c1 {
+    width: 400px; height: 400px;
+    background: chocolate;
+    top: -100px; right: -100px;
+    animation: float 6s ease-in-out infinite;
+}
+.c2 {
+    width: 200px; height: 200px;
+    background: black;
+    bottom: 60px; right: 300px;
+    animation: float 8s ease-in-out infinite reverse;
+}
+.c3 {
+    width: 120px; height: 120px;
+    background: chocolate;
+    top: 40%; right: 10%;
+    animation: float 5s ease-in-out infinite;
+}
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* ── TYPING CURSOR ── */
+.cursor-blink {
+    animation: blink 0.8s step-end infinite;
+    color: chocolate;
+    font-weight: 300;
+}
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* ── HERO STATS ── */
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 24px 0 28px;
+}
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.stat-num {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: black;
+    line-height: 1;
+}
+.stat-label {
+    font-size: 0.75rem;
+    color: rgb(80, 60, 10);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+.stat-divider {
+    width: 1px;
+    height: 36px;
+    background-color: rgba(0,0,0,0.25);
+}
+
+/* ── SCROLL HINT ── */
+.scroll-hint {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: rgb(80,60,10);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+.scroll-hint:hover { opacity: 1; }
+.scroll-arrow {
+    font-size: 1.2rem;
+    animation: bounce 1.6s infinite;
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+}
+
+/* ── ABOUT TAGS ── */
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+.about-tag {
+    background-color: black;
+    color: bisque;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+    border-radius: 99px;
+    transition: background-color 0.2s, transform 0.2s;
+    cursor: default;
+}
+.about-tag:hover {
+    background-color: chocolate;
+    transform: translateY(-2px);
+}
+
+/* ── FADE-UP ANIMATION ── */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+    </style>
+</head>
+<body>
+
+    <!-- CURSOR GLOW -->
+    <div id="cursor-glow"></div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="scroll-bar"></div>
+
+    <div id="main">
+
+        <!-- HEADER -->
+        <div id="header">
+            <div class="name">
+                <p style="text-align: center; font-weight: bolder;">MY</p>
+                <p style="text-align: center; font-weight: bolder;">PORTFOLIO</p>
+            </div>
+            <div class="text nav-link" onclick="goTo('page1')" data-page="page1">Home</div>
+            <div class="text nav-link" onclick="goTo('page2')" data-page="page2">About</div>
+            <div class="text nav-link" onclick="goTo('page3')" data-page="page3">Skills</div>
+            <div class="text nav-link" onclick="goTo('page4')" data-page="page4">Project</div>
+            <div id="contact" class="nav-link" onclick="goTo('page6')" data-page="page6"><p>Contact</p></div>
+        </div>
+        <div id="fakeheader"></div>
+
+        <!-- PAGE 1 - HOME -->
+        <div id="page1">
+            <div class="hero-circle c1"></div>
+            <div class="hero-circle c2"></div>
+            <div class="hero-circle c3"></div>
+
+            <div id="name1">
+                <p class="welcome-text">WELCOME TO MY PORTFOLIO</p>
+                <p class="hero-name">I am <span class="typed-name"></span><span class="cursor-blink">|</span></p>
+                <p class="hero-role">Frontend Developer &amp; CSE (AI/ML) Student</p>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num">2</span><span class="stat-label">Projects</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">6</span><span class="stat-label">Certificates</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">7+</span><span class="stat-label">Skills</span></div>
+                </div>
+                <div class="hero-btns">
+                    <button onclick="goTo('page4')">View Projects</button>
+                    <button class="outline" onclick="goTo('page6')">Contact Me</button>
+                </div>
+            </div>
+
+            <div class="scroll-hint" onclick="goTo('page2')">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow">&#8595;</div>
+            </div>
+        </div>
+
+        <!-- PAGE 2 - ABOUT -->
+        <div id="page2">
+            <div class="section-title fade-up">About Me</div>
+            <div class="about-container fade-up">
+                <div class="about-left">
+                    <div class="about-avatar">KJ</div>
+                </div>
+                <div class="about-right">
+                    <p class="about-text">
+                        Hi! I'm <strong>Karan Rajesh Jaisavar</strong>, a first-year Computer Science student
+                        specialising in <strong>AI &amp; Machine Learning</strong>.
+                    </p>
+                    <p class="about-text">
+                        I enjoy building web interfaces and working with data. I've learned
+                        <strong>C, Python, HTML, CSS, SQL</strong> and <strong>Power BI</strong> — and I'm always
+                        looking to add more tools to my kit.
+                    </p>
+                    <p class="about-text">
+                        Outside of coding, I'm passionate about how technology can solve real human problems — like
+                        mental health support and better digital habits.
+                    </p>
+                    <div class="about-tags">
+                        <span class="about-tag">🎓 1st Year CSE</span>
+                        <span class="about-tag">🤖 AI/ML Enthusiast</span>
+                        <span class="about-tag">🌐 Frontend Dev</span>
+                        <span class="about-tag">📊 Data Lover</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 3 - SKILLS -->
+        <div id="page3">
+            <div class="section-title fade-up">Skills</div>
+            <div class="skills-container fade-up">
+                <div class="skill-category">
+                    <div class="skill-cat-title">🌐 Frontend</div>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                        <span class="skill-pct">90%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">CSS</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                        <span class="skill-pct">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="50%"></div></div>
+                        <span class="skill-pct">50%</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-cat-title">💻 Programming</div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                        <span class="skill-pct">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">C Language</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+                        <span class="skill-pct">70%</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-cat-title">📊 Data Tools</div>
+                    <div class="skill-item">
+                        <span class="skill-name">SQL</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+                        <span class="skill-pct">70%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Power BI</span>
+                        <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+                        <span class="skill-pct">65%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 4 - PROJECTS -->
+        <div id="page4">
+            <div class="section-title fade-up">Projects</div>
+            <div class="projects-container fade-up">
+                <div class="project-card">
+                    <div class="project-num">01</div>
+                    <div class="project-name">Mental Health Chatbot</div>
+                    <div class="project-desc">
+                        An AI-powered chatbot designed to provide mental health support. It guides users through
+                        assessments and responds with helpful, mindful messages for emotional well-being.
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">AI / NLP</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-num">02</div>
+                    <div class="project-name">Screen Time Dashboard</div>
+                    <div class="project-desc">
+                        An interactive dashboard to track and visualise screen time usage. Features charts and
+                        analytics to help users understand and manage their digital habits.
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Power BI</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Data Viz</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 5 - CERTIFICATES -->
+        <div id="page5">
+            <div class="section-title">Certificates</div>
+            <div class="cert-cards-container">
+                <div class="cert-card">
+                    <div class="cert-card-icon">🏛️</div>
+                    <div class="cert-card-name">Nasscom Course</div>
+                    <div class="cert-card-org">Nasscom</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-card-icon">🤖</div>
+                    <div class="cert-card-name">AI Fundamentals</div>
+                    <div class="cert-card-org">Anthropic</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-card-icon">🐍</div>
+                    <div class="cert-card-name">Python Programming</div>
+                    <div class="cert-card-org">Cisco</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-card-icon">📊</div>
+                    <div class="cert-card-name">The Importance of Data Visualization</div>
+                    <div class="cert-card-org">IBM</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-card-icon">💼</div>
+                    <div class="cert-card-name">Career Management Essentials</div>
+                    <div class="cert-card-org">IBM</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-card-icon">⚡</div>
+                    <div class="cert-card-name">JavaScript Essentials</div>
+                    <div class="cert-card-org">Certificate</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 6 - CONTACT -->
+        <div id="page6">
+            <div class="section-title">Contact Me</div>
+            <div class="contact-container">
+                <p class="contact-tagline">Let's build something together</p>
+                <p class="contact-sub">I'm open to internships, collaborations and cool projects.<br>Feel free to reach out anytime!</p>
+                <div class="contact-links">
+                    <a href="mailto:karanjaisavar2425@gmail.com" class="contact-link">📧 Email Me</a>
+                    <a href="https://github.com/karanjaisavar" target="_blank" class="contact-link">🐙 GitHub</a>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-text">© 2025 Karan Rajesh Jaisavar</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Smooth scroll
+        function goTo(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Typing animation
+        const names = ['Karan Jaisavar', 'a Frontend Developer', 'a CSE AI/ML Student'];
+        let ni = 0, ci = 0, deleting = false;
+        const typedEl = document.querySelector('.typed-name');
+        function type() {
+            const current = names[ni];
+            if (!deleting) {
+                typedEl.textContent = current.slice(0, ++ci);
+                if (ci === current.length) { deleting = true; setTimeout(type, 1600); return; }
+            } else {
+                typedEl.textContent = current.slice(0, --ci);
+                if (ci === 0) { deleting = false; ni = (ni + 1) % names.length; }
+            }
+            setTimeout(type, deleting ? 50 : 90);
+        }
+        type();
+
+        // Scroll progress bar
+        const bar = document.getElementById('scroll-bar');
+        window.addEventListener('scroll', () => {
+            const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+            bar.style.width = pct + '%';
+        });
+
+        // Cursor glow
+        const glow = document.getElementById('cursor-glow');
+        document.addEventListener('mousemove', e => {
+            glow.style.left = e.clientX + 'px';
+            glow.style.top  = e.clientY + 'px';
+        });
+
+        // Fade-up on scroll
+        const fadeEls = document.querySelectorAll('.fade-up');
+        const fadeObs = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        fadeEls.forEach(el => fadeObs.observe(el));
+
+        // Animate skill bars on scroll
+        const skillBars = document.querySelectorAll('.skill-fill');
+        const barObs = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.style.width = e.target.dataset.width;
+            });
+        }, { threshold: 0.3 });
+        skillBars.forEach(b => { b.style.width = '0%'; barObs.observe(b); });
+
+        // Certificate pop-in
+        const certCards = document.querySelectorAll('.cert-card');
+        const certObs = new IntersectionObserver(entries => {
+            entries.forEach((e, i) => {
+                if (e.isIntersecting) setTimeout(() => e.target.classList.add('pop'), i * 100);
+            });
+        }, { threshold: 0.15 });
+        certCards.forEach(c => certObs.observe(c));
+
+        // Active nav highlight
+        const pages = ['page1','page2','page3','page4','page6'];
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pageObs = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    const active = document.querySelector(`.nav-link[data-page="${e.target.id}"]`);
+                    if (active) active.classList.add('active');
+                }
+            });
+        }, { threshold: 0.4 });
+        pages.forEach(id => { const el = document.getElementById(id); if (el) pageObs.observe(el); });
+    </script>
+</body>
+</html>
